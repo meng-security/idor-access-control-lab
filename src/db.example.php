@@ -1,0 +1,1 @@
+<?php $host = "127.0.0.1"; $db_user = "your_database_username"; $db_pass = "your_database_password"; $db_name = "idor_lab_db"; $conn = new mysqli($host, $db_user, $db_pass, $db_name); if ($conn->connect_error) { die("数据库连接失败。"); } $conn->set_charset("utf8"); ?>
